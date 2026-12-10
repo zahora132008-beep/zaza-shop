@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Search · ZAZA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="search">
+<div class="app has-tab">
+  <header id="topbar"></header>
+  <div class="wrap" style="padding-top:4px">
+    <div style="display:flex;align-items:center;gap:8px;border:1px solid var(--ink);border-radius:999px;padding:0 14px;height:48px;background:var(--surface)">
+      <svg viewBox="0 0 24 24" style="width:20px;height:20px;stroke:var(--muted);fill:none;stroke-width:1.6"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+      <input id="q" placeholder="Search abaya, linen, satin…" aria-label="Search" style="flex:1;border:0;outline:none;background:transparent;font-size:15px">
+    </div>
+  </div>
+  <div class="wrap" id="sug"></div>
+  <div class="wrap" id="results"></div>
+  <div id="footer"></div>
+  <nav id="tabbar"></nav>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
